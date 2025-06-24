@@ -11,7 +11,7 @@
 - 🤝 Looking to **collaborate on web apps**, especially in front-end or full-stack development
 
 ## 📫 How to reach me
-- 📨 Email: luyanavunge@gmail.com *(I'm trying to check it more often!)*
+- 📨 Email: luyanavungee@gmail.com *(I'm trying to check it more often!)*
 - 💼 GitHub: [github.com/yamaksjd](https://github.com/yamaksjd)
 
 ## ⚡ Fun Fact
