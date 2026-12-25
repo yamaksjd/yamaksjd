@@ -1,17 +1,26 @@
 # 👋 Hi there, I'm Luyana (@yamaksjd)
 
-## 👩‍💻 About Me
-- 💻 I'm a high school student passionate about **technology** and **software development**
-- 🌱 I'm currently learning **full-stack web development** (HTML, CSS, JavaScript, React, Node.js, Firebase, MongoDB)
-- 🛠 I'm working on several projects, including a **Tutor Manager** system and a **Voucher App** for small businesses
+Robotics Engineering with AI student at the **University of Warwick**, interested in **quantitative finance**, **algorithms** and building software that solves real problems.
 
-## 🚀 Goals
-- 🎯 Build real-world projects that solve everyday problems
-- 🌍 Apply to international universities (and gain meaningful work experience!)
-- 🤝 Looking to **collaborate on web apps**, especially in front-end or full-stack development
+## 🛠 What I work with
+- **Languages:** Python, C++, JavaScript, Java
+- **Web:** HTML/CSS, React, Node.js, Firebase, MongoDB
+- **Robotics:** ROS 2, CAD
+- Currently using **C++** for embedded programming in my Programmable Electronics module
+
+## 🚀 Projects
+- **Tutor Manager**: a management web app for a local tutoring centre (JavaScript, Firebase, FullCalendar, Chart.js). It cut the centre's daily scheduling admin from about 25–30 minutes to 2–3 minutes.
+- **Voucher App**: a voucher system for small businesses
+- **Exploring:** how reinforcement-learning agents behave in a simulated market-making game (Python)
+
+## 🎯 Right now I'm
+- Learning probability, statistics and the maths behind quantitative trading
+- Strengthening my Python and C++ through projects and problem solving
+- Open to collaborating on projects in algorithms, data or quant finance
+
 
 ## 📫 How to reach me
-- 📨 Email: luyanavungee@gmail.com *(I'm trying to check it more often!)*
+- 📨 Email: luyanavungee@gmail.com 
 - 💼 GitHub: [github.com/yamaksjd](https://github.com/yamaksjd)
 
 ## ⚡ Fun Fact
